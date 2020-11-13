@@ -6,4 +6,4 @@ A bot to log into your Splunk instance, check for new events and if there are ne
 
 
 * Make an IP search using Know Your IP module.
-* Store the API keys locally encrypted. 
+
